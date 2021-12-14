@@ -1,1 +1,0 @@
-Welcome to the warrior-gains wiki! Warrior gains is a social media platform that revolves around fitness and health. This is created for Wayne state students who like working out. Out platform, helps connect students with each other in the same niche. Users can post, like, and interact with other users on this platform. 
